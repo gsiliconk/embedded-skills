@@ -1,4 +1,10 @@
+![Embedded C Skills — Portable firmware. Clear boundaries.](./assets/banner.svg)
+
 # 嵌入式 C 解耦架构 Skills
+
+![Embedded C: C](https://img.shields.io/badge/Embedded%20C-C-6ee7b7?style=flat-square&labelColor=152238) ![Cortex--M: ARM](https://img.shields.io/badge/Cortex--M-ARM-6ee7b7?style=flat-square&labelColor=152238) ![Architecture: Skills](https://img.shields.io/badge/Architecture-Skills-6ee7b7?style=flat-square&labelColor=152238)
+
+[选择 Skill](#该用哪个-skill) · [安装](#安装) · [仓库结构](#仓库结构)
 
 一个面向 **Cortex-M 裸机嵌入式 C** 固件的双 skill 包，两者设计为可组合使用：
 
